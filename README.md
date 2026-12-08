@@ -26,7 +26,7 @@
 | Category | Technologies |
 |---|---|
 | Languages | Python, Java, JavaScript, SQL |
-| AI/ML | Machine Learning, Deep Learning, RAG |
+| AI/ML | Machine Learning, Deep Learning, NLP, RAG |
 | Frameworks | TensorFlow, PyTorch, Scikit-learn, FastAPI, Django, |
 | Databases | MySQL, MongoDB |
 | Tools | Git, GitHub, Docker, VS Code |

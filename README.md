@@ -40,7 +40,7 @@
 |---|---|---|
 | [Chatbot ](https://github.com/vijayp0910/Chatbot)| Intelligent conversational AI with context-aware responses | Python, NLP, LLMs |
 | [Health_agent](https://github.com/vijayp0910/health_agent) | AI-powered assistant for health | Python |
-| [jan-ai](https://github.com/vijayp0910/jan_ai-)| AI-powered assistant for scheme/recommendation intelligence | Python, AI/ML |
+| [jan-ai_scheme_assistant](https://github.com/vijayp0910/jan_ai-)| AI-powered assistant for scheme/recommendation intelligence | Python, AI/ML |
 
 ---
 
